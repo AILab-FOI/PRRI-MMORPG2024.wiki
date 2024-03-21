@@ -70,7 +70,7 @@ The target users of this project are people who are interested in multiplayer ex
 | Testing | 2 weeks | Medium |
 | Documentation | 3 weeks | Medium |
 ## 3.2 Gantt chart
-![Gantt](https://github.com/AILab-FOI/PRRI-MMORPG2024/assets/126473655/751dbb14-0656-4928-a7de-859a076e7270)
+![Gantt](https://github.com/AILab-FOI/PRRI-MMORPG2024/assets/126473655/f045c411-4028-40b0-aa05-fb772e9e45c5)
 # 4. Responsibilites
 ## 4.1 Role division
 The roles are divided into three main categories, Development, Art and System Design.
