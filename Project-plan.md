@@ -19,7 +19,16 @@ The target users of this project are people who are interested in multiplayer ex
 
 
 ## 2.2 Outputs
-- pitati na satu
+- Game Design Document
+- Functional MVP of Project
+- Art Assets
+- Audio Assets
+- UI Assets
+- Level Editor tools
+- Character Editor tools
+- Database of Players and/or Items
+- any other additional tools that might get developed during the project
+
 ## 2.3 Acceptance conditions
 **Software:**
 - must be able to have simultaneous and consistent communication without excessive lag, long pauses, or other more difficult technical difficulties with the connection
