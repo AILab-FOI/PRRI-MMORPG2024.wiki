@@ -18,7 +18,7 @@ The target users of this project are people who are interested in multiplayer ex
 - Allow players to communicate with each other in shared spaces
 
 
-## 2.2 Releases
+## 2.2 Outputs
 - pitati na satu
 ## 2.3 Acceptance conditions
 **Software:**
@@ -41,36 +41,70 @@ The target users of this project are people who are interested in multiplayer ex
 
 # 3. Work packages and timetable
 ## 3.1 Key work packages
-| Package | Duration | Priority |
+
+1. **Documentation**
+   
+| Activity | Duration | Priority |
 | - | - | - |
-| Creating the GDD (Game Design Document) | 1 week | High |
+| Creating the GDD (Game Design Document) | 13 week | High |
+| Documentation | 13 weeks | Medium |
+
+1. **Software engineering**
+
+| Activity | Duration | Priority |
+| -------------------------------- | - | - |
 | Server-side software development | 10 weeks | Very High |
 | Communication channels | 2 weeks | Low |
 | Database | 4 weeks | High |
 | User Accounts | 3 weeks | Medium |
 | Uitility software | 3 weeks | Medium |
 | Client-side development | 10 weeks | Very High |
-| System development | 6 weeks | Medium |
+| System development | 9 weeks | Medium |
+
+3. **Graphical design**
+  
+| Activity | Duration | Priority |
+| - | - | - |
 | Tilesets | 4 weeks | Very High |
 | Sprites | 5 weeks | Very High |
 | 3D models | 4 weeks | High |
 | UI (User Interface) | 2 weeks | Low |
 | Splash art | 2 weeks | Low |
+
+4. **Sound design**
+
+| Activity | Duration | Priority |
+| - | - | - |
 | Soundtrack | 4 weeks | Medium |
 | SFX (Sound effects) | 7 weeks | High |
+
+5. **Story direction**
+
+| Activity | Duration | Priority |
+| - | - | - |
 | Quest writing | 3 weeks | Medium |
 | Story writing | 4 weeks | High |
 | World building | 6 weeks | Very High |
-| Quest design | 6 weeks | Low |
+
+6. **System design**
+
+| Activity | Duration | Priority |
+| - | - | - |
 | Enemy NPC design | 3 weeks | High |
-| Itemisation | 4 weeks | Low |
-| Gear | 4 weeks | High |
+| Itemisation | 8 weeks | Low |
 | Class design | 3 weeks | Medium |
 | Level design | 7 weeks | Very High |
-| Testing | 2 weeks | Medium |
-| Documentation | 3 weeks | Medium |
+
+7. **Playtesting**
+
+| Activity | Duration | Priority |
+| - | - | - |
+| Testing | 3 weeks | Medium |
+| Feedback | 2 weeks | High |
+
 ## 3.2 Gantt chart
-![Gantt](https://github.com/AILab-FOI/PRRI-MMORPG2024/assets/126473655/f045c411-4028-40b0-aa05-fb772e9e45c5)
+![gantt_chart](https://github.com/AILab-FOI/PRRI-MMORPG2024/assets/126473655/ba19814a-21de-448a-ac74-72316e51e494)
+
 # 4. Responsibilites
 ## 4.1 Role division
 The roles are divided into three main categories, Development, Art and System Design.
@@ -135,11 +169,11 @@ Each division has its own chosen leader.
       - Iris Stare, Leon Lipovac
 - ##### Miscellaneous
   - Creating the GDD
-    - Ivan Šušnjara, Iris Stare
+    - Odgovorni: Ivan Šušnjara, Iris Stare
   - Testing
     - Outsourced
   - Documentation
-    - Ivan Šušnjara, Iris Stare
+    - Odgovorni: Ivan Šušnjara, Iris Stare
 ## 4.2 Communication
 Leads for different teams exist to organize themselves as smaller groups with internal communication.
 ## 4.3 Reporting
@@ -147,15 +181,24 @@ There are team meetings on a weekly basis.
 When something is done, it is reported to that divisions team lead within which the work was done, the division team leads answer to the overall team leaders.
 # 5. Risks
 1. Technical challenges such as:
-    - Ensuring seamless real-time interactions can lead to lag and performance issues,
+    - Ensuring seamless real-time interactions can lead to lag and performance issues
+  
+  To avoid such issues, we will have a minimum performance metrics certain components have to satisfy to ensure minimizing lag and performance problems.
+
 2. Maintaining a stable server infrastructure to work with a player base of a certain size, which poses a risk of problems with:
-    - scalability,
-    - network delay and
-    - security vulnerabilities.
+    - Scalability,
+    - Network delay and
+    - Security vulnerabilities.
+ 
+  To combat these, forward planning and future proofing key components like database infrastructure will help with dealing with these problems further when there is a higher playerbase.
+
 3. Certain complexity of game design and game mechanics can lead to:
-    - imbalances ("broken mechanics"),
-    - lack of player interest
-    - difficulties in attracting and retaining the player's attention.
+    - Imbalances ("broken mechanics"),
+    - Lack of player interest
+    - Difficulties in attracting and retaining the player's attention.
+ 
+  This risk will be tackled with internal testing and careful scoping to always keep a check on the ease of playing and QoL features of the game to ensure the complexity of the game is low enough to not confuse players but high enough to keep their interest.
+
 4. Time risks:
     - Sufficient "buffer" time is left between the submission of the project and the final version of the game so that major or minor problems can be ironed out with enough time considering the end of the semester
 
