@@ -141,11 +141,11 @@ Each division has its own chosen leader.
 - ##### Art team 
   - Graphics lead: Ariana Slaviček
     - Tileset
-      - Ivan Šušnjara, Leon Lipovac
+      - Ivan Šušnjara, Leon Lipovac, Lovro Banić
     - Sprite
       - Ariana Slaviček, Lara Rakić, Iris Stare
     - 3D model
-      - Ariana Slaviček, Iris Stare, Leon Lipovac, Vinko Bohnec
+      - Ariana Slaviček, Iris Stare, Leon Lipovac, Vinko Bohnec, Lovro Banić
     - UI
       - Ivan Šušnjara, Leon Lipovac, Vinko Bohnec
     - Splash art
@@ -157,11 +157,11 @@ Each division has its own chosen leader.
       - Fran Garafolić, Viktor Mikulan
   - Story lead: Lara Rakić
     - Quest writing
-      - Ariana Slaviček, Lara Rakić, Sebastian Kanižaj
+      - Ariana Slaviček, Lara Rakić, Sebastian Kanižaj, Lovro Banić
     - World building
-      - Ariana Slaviček, Lara Rakić, Sebastian Kanižaj
+      - Ariana Slaviček, Lara Rakić, Sebastian Kanižaj, Lovro Banić
     - Story
-      - Ariana Slaviček, Lara Rakić, Sebastian Kanižaj
+      - Ariana Slaviček, Lara Rakić, Sebastian Kanižaj, Lovro Banić
 - ##### System Design team
   - Lead: Ivan Šušnjara
     - Quest design
@@ -175,7 +175,7 @@ Each division has its own chosen leader.
     - Class Design
       - Ivan Šušnjara, Iris Stare
     - Level design
-      - Iris Stare, Leon Lipovac
+      - Iris Stare, Leon Lipovac, Ivan Šušnjara, Lovro Banić
 - ##### Miscellaneous
   - Creating the GDD
     - Odgovorni: Ivan Šušnjara, Iris Stare
