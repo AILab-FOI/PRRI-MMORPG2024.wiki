@@ -1,3 +1,10 @@
+### DOCUMENTATION GUIDELINES
+
+- begin docstring with """ or ctrl+shift+p and choose "create docstring"
+- strongly type ALL base classes (int, bool, float...)
+- do **NOT** type custom classes because of inheritance errors
+- always write return type and value
+
 # Table of Contents
 
 * [bullet](#bullet)
