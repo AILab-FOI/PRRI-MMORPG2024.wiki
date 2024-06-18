@@ -4,7 +4,7 @@ Datum: 14. lipnja 2024.
 Inačica:1.0
 Članovi tima
 ## DEV TEAM 
-	LEAD: Tomas Anić
+LEAD: Tomas Anić
 Server-side:  Thomas Anić Tin Račić Vili Vugrinec Vinko Bohnec
 Communications: Thomas Anić Vili Vugrinec
 Database: Ivan Šušnjara Tin Račić
@@ -14,7 +14,7 @@ Client-side:  Iris Stare Ivan Šušnjara Tin Račić Vinko Bohnec
 System dev:  Iris Stare Ivan Šušnjara Tin Račić Vinko Bohnec
 ## ART TEAM 
 ART
-	LEAD: Ariana Slaviček
+LEAD: Ariana Slaviček
 Tileset: Ivan Šušnjara Leon Lipovac Lovro Banić
 Sprite:  Ariana Slaviček Lara Rakić Iris Stare
 3d model:  Ariana Slaviček Iris Stare Leon Lipovac Vinko Bohnec Lovro Banić
@@ -104,7 +104,6 @@ Sistemski zahtjevi: server za hostanje, baza podataka, osobno računalo za igran
 
 
 ## Plan razvoja
-Ključne točke: Ključne točke razvoja i njihovi očekivani datumi dovršetka.
 Pregled proračuna: Mjesečni troškovi održavanja servera i baza podataka, troškovi potencijalnih back-upova podataka
 
 
