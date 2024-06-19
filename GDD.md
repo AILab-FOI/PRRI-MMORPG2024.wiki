@@ -1,6 +1,6 @@
 # Game Design Document
 * **Naslov igre:** Age of Dogma
-* **Datum:** 19. l ipnja 2024.
+* **Datum:** 19. lipnja 2024.
 
 ## DEV TEAM 
 * LEAD: Tomas Anić
