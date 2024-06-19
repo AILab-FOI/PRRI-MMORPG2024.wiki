@@ -129,11 +129,11 @@ U biti, snalaženje u ovim izazovima zahtijeva precizno planiranje, jaku tehnič
 * Strategija monetizacije: Mjesečna pretplata na server
 
 ## Korišteni alati
-udio.io - AI za generiranje zvuka
-MagicaVoxel - za izradu voxel modela koji će se pretvoriti u stacked sprites
-ZEO - Baza podataka
-ArcWeave - planiranje i pisanje priče
-Bfxr - za generiranje 8 bit sound effect-a
-LMMS - za editanje zvukova i glazbe
+* udio.io - AI za generiranje zvuka
+* MagicaVoxel - za izradu voxel modela koji će se pretvoriti u stacked sprites
+* ZEO - Baza podataka
+* ArcWeave - planiranje i pisanje priče
+* Bfxr - za generiranje 8 bit sound effect-a
+* LMMS - za editanje zvukova i glazbe
 
 Samostalno je napravljen alat u sklopu projekta za izradu i editiranje mapa igre.
