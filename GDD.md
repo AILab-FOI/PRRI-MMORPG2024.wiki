@@ -95,7 +95,8 @@ Neki od zvukova koji su korišteni u igri, kreirani su pomoću inovativnog alata
 * **Stroj igre:** Py Game.
 * **Platforma:** Windows - itch.io
 * **Sistemski zahtjevi:** server za hostanje, baza podataka, osobno računalo za igranje igre, prikladni periferijski uređaji
-
+* **ERA model:**
+![](https://i.imgur.com/HLU1OYc.png)
 
 ## Plan razvoja
 **Pregled proračuna:** Mjesečni troškovi održavanja servera i baza podataka, troškovi potencijalnih back-upova podataka
@@ -123,16 +124,16 @@ _Vremenski rizici:_
 Između predaje projekta i konačne verzije igrice ostavljeno je dovoljno "buffer" vremena kako bi se veći ili manji problemi mogli izgladiti uz dovoljno vremena s obzirom na kraj semestra.
 U biti, snalaženje u ovim izazovima zahtijeva precizno planiranje, jaku tehničku stručnost i stalnu prilagodbu kako bi se rizici sveli na najmanju moguću mjeru i postigao uspjeh u razvoju i uspješnom stvaranju MMORPG-ova.
 
-
-
 ## Marketing i monetizacija
 * Marketinška strategija: online marketing, preko itch.io i platforma za oglašavanje igara
 * Strategija monetizacije: Mjesečna pretplata na server
 
+## Korišteni alati
+udio.io - AI za generiranje zvuka
+MagicaVoxel - za izradu voxel modela koji će se pretvoriti u stacked sprites
+ZEO - Baza podataka
+ArcWeave - planiranje i pisanje priče
+Bfxr - za generiranje 8 bit sound effect-a
+LMMS - za editanje zvukova i glazbe
 
-
-	
-	
-	
-
-	
+Samostalno je napravljen alat u sklopu projekta za izradu i editiranje mapa igre.
